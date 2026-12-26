@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Aleksander Lis
 
-**17-year-old student with a passion for programming** 🇵🇱  
+**18-year-old student with a passion for programming** 🇵🇱  
 *Building web apps, solving algorithmic challenges, experimenting with tech*
 
 ---
